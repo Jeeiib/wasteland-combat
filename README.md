@@ -1,4 +1,4 @@
-# Wasteland Combat
+# Fallout Combat
 
 Mini jeu de combat au tour par tour dans l'univers Fallout, developpe en Vue.js 3.
 
